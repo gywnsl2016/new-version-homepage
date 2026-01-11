@@ -1,0 +1,70 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 첫 홈페이지</title>
+    <style>
+        /* CSS: 디자인을 담당합니다 */
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        header {
+            background: #333;
+            color: #fff;
+            padding: 2rem 0;
+        }
+        section {
+            padding: 2rem;
+            background: white;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>안녕하세요, 반갑습니다!</h1>
+        <p>저의 첫 번째 웹사이트에 오신 것을 환영합니다.</p>
+    </header>
+
+    <section>
+        <h2>소개</h2>
+        <p>HTML과 CSS를 배워서 나만의 페이지를 만들고 있어요.</p>
+        <button onclick="sayHello()">인사말 보기</button>
+        <p id="message"></p>
+    </section>
+
+    <script>
+        // JavaScript: 동작을 담당합니다
+        function sayHello() {
+            const msgElement = document.getElementById('message');
+            msgElement.innerHTML = "반가워요! 오늘 하루도 즐거운 코딩 되세요! 🚀";
+            msgElement.style.color = "#007bff";
+            msgElement.style.fontWeight = "bold";
+        }
+    </script>
+
+</body>
+</html>
